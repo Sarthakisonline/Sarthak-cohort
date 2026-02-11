@@ -1,0 +1,413 @@
+🔹 Git kya hai?
+
+Git ek Version Control System hai.
+
+👉 Git kya karta hai?
+
+Code ke changes track karta hai
+
+Har change ka record (history) rakhta hai
+
+
+👉 Git kyu use hota hai?
+
+Galti ho jaye to purana code wapas la sakte hain
+
+Same project pe multiple log kaam kar sakte hain
+
+Code safe & organized rehta hai
+
+
+👉 Git kab use hota hai?
+
+Jab project start hota hai
+
+Jab code me changes hote hain
+
+Jab versions manage karne hote hain
+
+
+
+🔹 GitHub kya hai?
+
+GitHub ek online platform / website hai.
+
+👉 GitHub kya karta hai?
+
+Git repositories ko online store karta hai
+
+Code share & collaborate karne deta hai
+
+
+👉 GitHub kyu use hota hai?
+
+Team ke sath kaam karne ke liye
+
+Code ka backup rakhne ke liye
+
+Open‑source contribution ke liye
+
+
+
+🔹 Git vs GitHub (Difference)
+
+Git → Software / Tool (local system)
+
+GitHub → Platform / Website (online)
+
+
+
+
+🔹 Git Configuration (First Time Only)
+
+👉 Kyu zaroori hai?
+
+Har commit ke sath username aur email attach hota hai
+
+git config --global user.name "Your Name"
+git config --global user.email "youremail@gmail.com"
+
+
+🔹 Git ka Internal Flow (Bahut Important)
+
+1️⃣ Working Directory
+
+Jaha hum files edit karte hain
+
+
+2️⃣ Staging Area
+
+Commit se pehle files yaha jati hain
+
+git add yahi kaam karta hai
+
+
+3️⃣ Repository (.git)
+
+Jaha commits permanently save hote hain
+
+
+👉 Flow: Working Directory → Staging Area → Repository
+
+
+
+🔹 Git Commands – Agar ye kaam karna ho to ye command dalo
+
+
+
+👉 Naya project Git me lana ho
+
+git init
+
+Isse project Git ke under aa jayega
+
+
+
+👉 File ka status dekhna ho
+
+git status
+
+Isse pata chalega kaun si file new / modified hai
+
+
+
+👉 File commit ke liye ready karni ho
+
+git add file.txt
+
+Sirf ek file add hogi
+
+git add .
+
+Saari files add ho jayengi
+
+
+👉 Code save (commit) karna ho
+
+git commit -m "message"
+
+Isse code permanently save ho jayega
+
+
+👉 Abhi kya change hua hai dekhna ho
+
+git diff
+
+Commit se pehle difference dikh jayega
+
+
+👉 Purani commits dekhni ho
+
+git log
+
+Saari commit history dikh jayegi
+
+
+👉 New branch banana ho
+
+git branch feature1
+
+Isse nayi branch ban jayegi
+
+
+👉 Branch change karni ho
+
+git checkout feature1
+
+Ab tum feature1 branch me kaam kar rahe ho
+
+
+👉 Branch ka kaam main me jodna ho
+
+git merge feature1
+
+Feature branch main me merge ho jayegi
+
+
+👉 Galat commit hata ke wapas jana ho (safe)
+
+git revert commit_id
+
+Naya commit banega jo galti undo karega
+
+
+👉 Last commit hata ke pichhe jana ho (danger)
+
+git reset --hard HEAD~1
+
+Last commit + code delete ho jayega
+
+
+
+👉 Temporary kaam side me rakhna ho
+
+git stash
+
+Changes hide ho jayenge
+
+git stash pop
+
+Wapas aa jayenge
+
+
+🔸 git status
+
+File ka current status batata hai
+
+
+git status
+
+
+🔸 git add
+
+File ko staging area me bhejta hai
+
+
+git add file.txt
+git add .
+
+
+
+🔸 git commit
+
+Changes ko save karta hai message ke sath
+
+
+git commit -m "message"
+
+
+
+🔸 git log
+
+Saari commit history dikhata hai
+
+
+git log
+
+
+
+🔸 git diff
+
+Changes compare karta hai
+
+
+git diff
+
+
+
+🔹 Branching (Professional Level)
+
+🔸 git branch
+
+New branch banata hai
+
+
+git branch feature1
+git branch
+
+🔸 git checkout / switch
+
+Branch change karta hai
+
+
+git checkout feature1
+
+🔸 git merge
+
+Branch ko main me jodta hai
+
+
+git merge feature1
+
+
+🔹 Undo / Safety Commands
+
+🔸 git reset
+
+Commit ya staging ko wapas karta hai
+
+
+git reset --soft HEAD~1
+git reset --hard HEAD~1
+
+🔸 git revert
+
+Safe undo (new commit banata hai)
+
+
+git revert commit_id
+
+
+🔹 git stash
+
+Temporary changes ko hide karta hai
+
+
+git stash
+git stash pop
+
+
+🔹 .gitignore
+
+Un files ko ignore karta hai jo Git me nahi chahiye
+
+
+node_modules/
+.env
+*.log
+
+
+🔹 GitHub – Agar ye kaam karna ho to ye command dalo
+
+👉 GitHub ka project apne system me lana ho
+
+git clone URL
+
+Repo download ho jayega
+
+
+👉 Local project ko GitHub se connect karna ho
+
+git remote add origin URL
+
+Connection ban jayega
+
+👉 Apna code GitHub pe bhejna ho
+
+git push origin main
+
+Code GitHub pe upload ho jayega
+
+
+👉 Team ka latest code lana ho
+
+git pull
+
+Naya updated code aa jayega
+
+
+👉 Sirf update check karna ho, merge nahi
+
+git fetch
+
+Code safe rahega, merge nahi hoga
+
+
+
+🔹 GitHub Important Terms
+
+Repository
+
+Project ka online folder
+
+
+Fork
+
+Dusre ke project ki copy apne account me
+
+
+Pull Request (PR)
+
+Apne changes ko main project me add karne ki request
+
+
+Issues
+
+Bug ya feature request track karne ke liye
+
+
+README.md
+
+Project ka intro file
+
+
+🔹 GitHub Actions (Basic Idea)
+
+Automatic kaam (CI/CD)
+
+Push hote hi test / build run
+
+
+
+🔐 Git & GitHub ke Secret Tips (Coding Experience Improve Karne ke Liye)
+
+1️⃣ Small commits karo – ek commit = ek change
+
+2️⃣ Meaningful commit message likho ❌ update ✅ fix login bug
+
+3️⃣ Branch bina dare use karo – main branch safe rakho
+
+4️⃣ git status bar‑bar use karo – confusion kam hota hai
+
+5️⃣ .gitignore hamesha start me banao
+
+6️⃣ Pull karne se pehle push mat karo (conflict se bachne ke liye)
+
+7️⃣ PR khud ke repo me bhi banao – habit banegi
+
+8️⃣ GitHub profile clean rakho – recruiters dekhte hain
+
+9️⃣ README achha likho – project samjh aata hai
+
+🔟 Git sirf command nahi, habit hai – daily use se master banta hai
+
+
+🎯 Final Revision
+
+Git = version control tool
+
+GitHub = collaboration platform
+
+Flow = add → commit → push
+
+Team work = branch → PR → merge
+
+
+
+Example (ab notes me aise hi likha hai):
+
+Agar naya project Git me lana ho → git init → Git start ho jayega
+
+Agar code save karna ho → git commit -m "msg" → Code permanently save
+
+Agar GitHub pe code bhejna ho → git push origin main → Code upload

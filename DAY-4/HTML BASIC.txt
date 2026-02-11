@@ -1,0 +1,294 @@
+📘 HTML BASIC – COMPLETE & PROPER NOTES
+
+
+1. File & Folder Concept
+
+File: Single type of data.
+
+Examples:
+
+image.jpg
+
+notes.txt
+
+music.mp3
+
+video.mp4
+
+
+Folder: Collection of files.
+
+File Name vs Extension
+
+image, notes, music, video → File Names
+
+jpg, txt, mp3, mp4 → File Extensions
+
+
+Extension file ka type batata hai (image, text, audio, video).
+
+2. What is HTML?
+
+HTML (Hyper Text Markup Language)
+
+Website ka structure banata hai.
+
+Content + SEO me important role play karta hai.
+
+Programming language nahi hai.
+
+Ye ek Markup Language hai.
+
+Tags < > ke andar likhe jaate hain.
+
+
+
+3. HTML Boilerplate (Basic Structure)
+
+Code:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Website</title>
+</head>
+<body>
+
+</body>
+</html>
+
+Output:
+
+Browser me blank page open hoga.
+
+Title bar me "My First Website" dikhega.
+
+
+Note: VS Code me Shift + ! dabane se boilerplate auto generate ho jata hai.
+
+
+4. Head Tag <head>
+
+Head tag me website ki information hoti hai:
+
+Title
+
+Meta tags
+
+SEO related information
+
+
+Example:
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="This is my website">
+  <meta name="keywords" content="html, learning, web">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Learning</title>
+</head>
+
+
+5. Body Tag <body>
+
+Body tag me actual website ka visible content hota hai:
+
+Text
+
+Image
+
+Video
+
+Form
+
+
+6. Headings
+
+Code:
+
+<h1>Main Heading</h1>
+<h2>Sub Heading</h2>
+<h3>Small Heading</h3>
+
+Output:
+
+H1 sabse bada heading hota hai.
+
+H6 sabse chhota heading hota hai.
+
+
+7. Paragraph, Bold, Italic, Underline
+
+Code:
+
+<p>This is a <b>bold</b> <i>italic</i> <u>underline</u> text</p>
+
+Output:
+
+This is a bold italic underline text.
+
+
+8. Superscript & Subscript
+
+Superscript Code:
+
+<p>2<sup>2</sup> = 4</p>
+
+Output: 2² = 4
+
+Subscript Code:
+
+<p>LOG<sub>10</sub> = 1</p>
+
+Output: LOG₁₀ = 1
+
+9. Lorem (Dummy Text)
+
+Code:
+
+<p>Lorem ipsum dolor sit amet.</p>
+
+Used for testing layout and design.
+
+10. Comment in HTML
+
+Code:
+
+<!-- This is a comment -->
+
+Comment browser me show nahi hota.
+
+
+11. Lists
+
+Ordered List
+
+<ol>
+  <li>HTML</li>
+  <li>CSS</li>
+  <li>JS</li>
+</ol>
+
+Output:
+
+1. HTML
+
+
+2. CSS
+
+
+3. JS
+
+
+Unordered List
+
+<ul>
+  <li>Apple</li>
+  <li>Mango</li>
+</ul>
+
+
+12. Anchor Tag (Link)
+
+Code:
+
+<a href="https://instagram.com" target="_blank">Instagram</a>
+
+Output:
+
+Click karne par Instagram new tab me open hoga.
+
+
+13. Image Tag
+
+Code:
+
+<img src="image.jpg" alt="Image not found" width="200">
+
+Output:
+
+Image show hogi.
+
+Image missing hui to alt text show hoga.
+
+
+
+14. Line Break
+
+Hello<br>World
+
+Output: Hello
+World
+
+15. Video & Audio
+
+Video Code:
+
+<video src="video.mp4" controls autoplay loop muted></video>
+
+Audio Code:
+
+<audio src="audio.mp3" controls></audio>
+
+
+16. Iframe
+
+<iframe src="https://example.com"></iframe>
+
+Used to show another website inside your website.
+
+
+17. Form
+
+Code:
+
+<form>
+  <input type="text" placeholder="Enter name" required>
+  <input type="email" placeholder="Enter email">
+
+  <input type="radio" name="gender"> Male
+  <input type="radio" name="gender"> Female
+
+  <input type="checkbox" id="tc">
+  <label for="tc">Accept Terms</label>
+
+  <button>Submit</button>
+</form>
+
+
+18. Details & Summary
+
+<details>
+  <summary>ALL TOPIC</summary>
+  <ol>
+    <li>HTML</li>
+    <li>CSS</li>
+  </ol>
+</details>
+
+Output:
+
+ALL TOPIC (clickable dropdown)
+
+
+19. Div Tag
+
+<div>
+  <p>This is inside div</p>
+</div>
+
+Used for grouping elements and layout making.
+
+20. Extra Important Tips
+
+HTML case-insensitive hota hai.
+
+Hamesha image me alt attribute use karo (SEO ke liye important).
+
+Ek page me sirf ek H1 best practice hai.
+
+Proper indentation use karo for readability.
+
+HTML + CSS + JavaScript = Complete Website.

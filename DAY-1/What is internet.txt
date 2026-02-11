@@ -1,0 +1,80 @@
+Q1) HISTORY OF WEB
+
+WEB 1.0 (Early 1990s)
+Web 1.0 me sirf static website hoti thi.
+User sirf content dekh sakta tha, edit ya comment nahi kar sakta.
+Example: old blogs, newspaper websites.
+
+WEB 2.0 (2004 – Present)
+Web 2.0 interactive web hai.
+User see, write, edit, share content kar sakta hai.
+Example: WhatsApp, Facebook, Instagram, YouTube.
+
+WEB 3.0 (Future / Emerging)
+Web 3.0 decentralized aur encrypted web hai.
+User apna data khud control karta hai.
+Blockchain technology use hoti hai.
+Example: NFTs, crypto tokens, dApps.
+
+
+Q2) HOW COMPUTER COMMUNICATE
+
+Computer ek dusre se IP Address ke through communicate karte hai.
+IP address ISP (Internet Service Provider) deta hai.
+
+Process:
+
+1. Computer A message bhejna chahta hai Computer B ko
+
+2. Data small parts me divide hota hai jise packets bolte hai
+
+3. ISP packets ko internet par bhejta hai
+
+4. Routers best path choose karte hai
+
+5. Data Computer B tak pahuch jata hai
+
+
+Q3) HOW DATA TRAVELS ACROSS THE WORLD
+
+Data duniya bhar me in ways se travel karta hai:
+
+1. Routing – Routers best aur fastest path choose karte hai
+
+2. Underwater Fiber Optic Cables – Countries ke beech data transfer hota hai
+
+3. Switches – Local area network me devices ko connect karte hai
+
+
+Q4) DOMAIN NAME, IP ADDRESS, MAC ADDRESS, ROUTING
+
+Domain Name:
+Website ka easy naam hota hai jaise google.com
+IP address yaad rakhne se easy hota hai.
+
+IP Address:
+Website ya device ki unique identity hoti hai.
+Example: 192.168.1.1
+
+MAC Address:
+Device ka hardware address hota hai.
+Local network me device ko identify karta hai.
+
+Routing:
+Data ko A se B tak pahuchane ka process routing kehlata hai.
+
+
+Q5) ISP & DNS WORKING TOGETHER
+
+ISP (Internet Service Provider):
+Internet service provide karta hai.
+Example: Jio, Airtel, BSNL.
+
+DNS (Domain Name System):
+Domain name ko IP address me convert karta hai.
+
+Process:
+User google.com open karta hai →
+ISP DNS se IP poochta hai →
+DNS IP deta hai →
+ISP server se data laata hai.

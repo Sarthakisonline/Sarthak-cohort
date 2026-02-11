@@ -1,0 +1,97 @@
+Q6) CLIENT – SERVER MODEL
+
+Client-server model internet ka base hai.
+
+Client:
+User ka device ya browser hota hai.
+Client hamesha request bhejta hai.
+
+Server:
+Server request process karta hai aur response deta hai.
+Data store karta hai aur 24/7 run karta hai.
+
+
+Q7) DIFFERENCE BETWEEN CLIENT & SERVER
+
+Client:
+
+Request bhejta hai
+
+UI (website design) dekhta hai
+
+Browser ya user device hota hai
+
+
+Server:
+
+Data store karta hai
+
+Logic process karta hai
+
+24/7 active hota hai
+
+
+Q8) HTTP REQUEST RESPONSE CYCLE
+
+HTTP ke through client aur server communicate karte hai.
+
+Steps:
+
+1. User URL open karta hai
+
+2. Browser HTTP request bhejta hai
+
+3. Server request process karta hai
+
+4. Server response bhejta hai
+
+5. Browser website render karta hai
+
+
+Q9) WHAT HAPPENS WHEN YOU VISIT A WEBSITE
+
+1. Request ISP ke paas packets me jaati hai
+
+2. ISP DNS se IP address poochta hai
+
+3. Request server tak pahuchti hai
+
+4. Server response bhejta hai
+
+5. Browser website show karta hai
+
+6. Cache ki wajah se website fast load hoti hai
+
+
+Q10) FRONTEND & BACKEND
+
+Frontend:
+User jo website ka part dekhta hai use frontend kehte hai.
+Example: buttons, text, images.
+
+Backend:
+Website ka logic, database aur server-side process backend hota hai.
+User backend ko directly access nahi kar sakta.
+
+
+Q11) STATIC & DYNAMIC WEBSITE
+
+Static Website:
+Same content sab users ko dikhata hai.
+Example: Portfolio website.
+
+Dynamic Website:
+Har user ko different data dikhata hai.
+Example: Flipkart, Instagram.
+
+Q12) WEB HOSTING
+
+Web hosting ek service hai jaha website ka data internet par store hota hai.
+
+Types of Hosting:
+
+1. Shared Hosting – Small websites ke liye
+
+2. VPS Hosting – Medium projects ke liye
+
+3. Cloud Hosting – Large scale websites ke liye
